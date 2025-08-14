@@ -1,0 +1,205 @@
+#:kivy 2.1.0
+# sumatec.kv
+<FormularioScreen>:
+    name: 'formulario'
+    BoxLayout:
+        orientation: 'vertical'
+        ScrollView:
+            do_scroll_x: False
+            do_scroll_y: True
+            BoxLayout:
+                orientation: 'vertical'
+                size_hint_y: None
+                height: self.minimum_height
+                padding: 20
+                spacing: 15
+
+                Label:
+                    text: "Informe Técnico"
+                    font_size: '24sp'
+                    bold: True
+                    halign: 'center'
+                    size_hint_y: None
+                    height: self.texture_size[1]
+
+                Label:
+                    text: "Comprobación de parámetros de Aire Acondicionado: Mantención Preventiva"
+                    font_size: '18sp'
+                    halign: 'center'
+                    size_hint_y: None
+                    height: self.texture_size[1]
+
+                Label:
+                    text: "Lista de verificación de la inspección de mantenimiento preventivo del equipo de aire acondicionado."
+                    font_size: '14sp'
+                    halign: 'center'
+                    size_hint_y: None
+                    height: self.texture_size[1]
+
+                Label:
+                    text: "Preparado por:"
+                TextInput:
+                    id: preparado_por
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Ejecutado en:"
+                TextInput:
+                    id: ejecutado_en
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Datos generales"
+                    font_size: '20sp'
+                    bold: True
+
+                Label:
+                    text: "Fecha y hora de inicio:"
+                TextInput:
+                    id: fecha_hora
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Empresa/cliente:"
+                TextInput:
+                    id: empresa
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Dirección:"
+                TextInput:
+                    id: direccion
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Capacidad del equipo:"
+                TextInput:
+                    id: capacidad
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Tipo:"
+                TextInput:
+                    id: tipo
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Marca:"
+                TextInput:
+                    id: marca
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Modelo:"
+                TextInput:
+                    id: modelo
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Tipo de refrigerante:"
+                TextInput:
+                    id: refrigerante
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Código o S/N:"
+                TextInput:
+                    id: codigo
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Comprobación del aire acondicionado"
+                    font_size: '20sp'
+                    bold: True
+
+                Label:
+                    text: "Funcionamiento de control remoto con todas las funciones:"
+                TextInput:
+                    id: control_remoto
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Temperatura climatizada:"
+                TextInput:
+                    id: temp_climatizada
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Temperatura de set Point:"
+                TextInput:
+                    id: set_point
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Estado físico de serpentín de condensador y evaporador:"
+                TextInput:
+                    id: estado_serpentines
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Medición de presión en tubería de admisión:"
+                TextInput:
+                    id: presion_admision
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Medición de presión en tubería de chequeo de capacidades de capacitores permanentes y arranque:"
+                TextInput:
+                    id: presion_capacitores
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Limpieza de serpentines (Lavado y sopleteado):"
+                TextInput:
+                    id: limpieza_serpentines
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Limpieza de filtro de consola/manejadora interna/externa:"
+                TextInput:
+                    id: limpieza_filtro
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "¿Chequeo de fajas?"
+                TextInput:
+                    id: chequeo_fajas
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Chequeo de cojines y bushins de motores:"
+                TextInput:
+                    id: chequeo_cojines
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Label:
+                    text: "Chequeo de ventiladores:"
+                TextInput:
+                    id: chequeo_ventiladores
+                    size_hint_x: 0.9
+                    multiline: False
+
+                Widget:
+                    size_hint_y: None
+                    height: 50  # Espacio final para scroll
